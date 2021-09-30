@@ -23,3 +23,15 @@
 `cd /path/to/PX4-Autopilot`
 
 `make px4_sitl gazebo`
+
+
+Поддерживаемые транспортные средства и make команды перечислены ниже (нажмите ссылки, чтобы просмотреть изображения транспортных средств).
+| Транспортное средство  |     Команда             |
+| ---------------------- | ----------------------- |
+|[Quadrotor](https://docs.px4.io/master/en/simulation/gazebo_vehicles.html#quadrotor)| `make px4_sitl gazebo`  |
+| [Quadrotor with Optical Flow](https://docs.px4.io/master/en/simulation/gazebo_vehicles.html#quadrotor_optical_flow)  | `make px4_sitl gazebo_iris_opt_flow`  |
+|[3DR Solo (Quadrotor)](https://docs.px4.io/master/en/simulation/gazebo_vehicles.html#3dr_solo)| `make px4_sitl gazebo_solo`|
+|[Typhoon H480 (Hexrotor)  (supports video streaming)](https://docs.px4.io/master/en/simulation/gazebo_vehicles.html#typhoon_h480)|`make px4_sitl gazebo_typhoon_h480`|
+|[Standard Plane](https://docs.px4.io/master/en/simulation/gazebo_vehicles.html#standard_plane)|`make px4_sitl gazebo_plane`|
+### _Примечание_
+>Для получения полного списка целей сборки выполните команду make px4_sitl list_vmd_make_targets (и отфильтруйте те, которые начинаются с gazebo_).
