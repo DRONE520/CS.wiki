@@ -5,3 +5,4 @@
 
 [![(https://s3-us-west-2.amazonaws.com/selbystorage/wp-content/uploads/2016/02/gazebo_quad_cam.png)](https://youtu.be/qfFF9-0k4KA)
 
+[![](https://s3-us-west-2.amazonaws.com/selbystorage/wp-content/uploads/2016/02/gazebo_quad_cam.png)]https://youtu.be/qfFF9-0k4KA)
