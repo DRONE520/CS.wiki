@@ -45,4 +45,4 @@
 
 Вы можете поднять его в воздух, набрав: `pxh> commander takeoff`
 
-С более подробной информацией о функциональных возможностях, предлагаемых , можно ознакомиться[здесь](https://docs.px4.io/master/en/simulation/gazebo.html#usage-configuration-options)
+С более подробной информацией о функциональных возможностях, предлагаемых Gazebo, можно ознакомиться [здесь](https://docs.px4.io/master/en/simulation/gazebo.html#usage-configuration-options).
