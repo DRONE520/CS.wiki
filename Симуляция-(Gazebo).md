@@ -3,4 +3,4 @@
 
 **Поддерживаемые транспортные средства:** Quad (Iris and Solo, Hex (Typhoon H480), Generic quad delta VTOL, Tailsitter, Plane, Rover, Submarine/UUV.
 ![](https://youtu.be/qfFF9-0k4KA)
-[![IMAGE ALT TEXT HERE](https://youtu.be/qfFF9-0k4KA)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://youtu.be/qfFF9-0k4KA)
