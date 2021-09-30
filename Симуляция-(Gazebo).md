@@ -13,3 +13,12 @@
 * macOS: [Development Environment on Mac](https://docs.px4.io/master/en/dev_setup/dev_env_mac.html)
 * Linux: [Development Environment on Ubuntu LTS / Debian Linux > Gazebo, JMAVSim and NuttX (Pixhawk) Targets](https://docs.px4.io/master/en/dev_setup/dev_env_linux_ubuntu.html#gazebo-jmavsim-and-nuttx-pixhawk-targets)
 * Windows: Not supported.
+
+## Запуск моделирования
+
+Запустите моделирование, запустив PX4 SITL и gazebo с конфигурацией планера для загрузки (multicopters, planes, VTOL, optical flow and multi-vehicle simulations are supported).
+
+Самый простой способ сделать это - открыть терминал в корневом каталоге репозитория PX4 PX4-Автопилот и вызвать `make` для достижения желаемой цели. Например, для запуска моделирования квадрокоптера(по умолчанию):
+
+`cd /path/to/PX4-Autopilot`
+`make px4_sitl gazebo`
