@@ -35,3 +35,8 @@
 |[Standard Plane](https://docs.px4.io/master/en/simulation/gazebo_vehicles.html#standard_plane)|`make px4_sitl gazebo_plane`|
 ### _Примечание_
 >Для получения полного списка целей сборки выполните команду make px4_sitl list_vmd_make_targets (и отфильтруйте те, которые начинаются с gazebo_).
+
+Приведенные выше make-команды сначала создают PX4, а затем запускают его вместе с симулятором.
+
+Как только PX4 запустится, он запустит оболочку PX4, как показано ниже.
+![](https://sun9-76.userapi.com/impg/GHSMq_GaJjmQQmlYdYxAAOpdp6z3sfW6WR_ktA/TiB0ZapVHAQ.jpg?size=1016x686&quality=96&sign=7266cb79d7774b6aa2766a13dd4dd3d1&type=album)
