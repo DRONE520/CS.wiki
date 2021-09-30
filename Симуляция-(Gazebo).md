@@ -40,3 +40,9 @@
 
 Как только PX4 запустится, он запустит оболочку PX4, как показано ниже.
 ![](https://sun9-76.userapi.com/impg/GHSMq_GaJjmQQmlYdYxAAOpdp6z3sfW6WR_ktA/TiB0ZapVHAQ.jpg?size=1016x686&quality=96&sign=7266cb79d7774b6aa2766a13dd4dd3d1&type=album)
+
+Консоль выведет состояние, когда PX4 загрузит файлы инициализации и параметров для конкретного планера, дождется (и подключится) к симулятору. Как только появится информационная строка [ecl/EKF] `commencing GPS fusion`, транспортное средство готово к работе.
+
+Вы можете поднять его в воздух, набрав: `pxh> commander takeoff`
+
+С более подробной информацией о функциональных возможностях, предлагаемых , можно ознакомиться[здесь](https://docs.px4.io/master/en/simulation/gazebo.html#usage-configuration-options)
