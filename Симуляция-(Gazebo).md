@@ -2,3 +2,4 @@
 [Gazebo](http://gazebosim.org/)-это мощная среда 3D-моделирования для автономных роботов, которая подходит для тестирования избегания объектов и тестирования компьютерного зрения. Далее будем рассматривать его использование с SITL и одним транспортным средством.
 
 **Поддерживаемые транспортные средства:** Quad (Iris and Solo, Hex (Typhoon H480), Generic quad delta VTOL, Tailsitter, Plane, Rover, Submarine/UUV.
+![](https://youtu.be/qfFF9-0k4KA)
