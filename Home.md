@@ -84,7 +84,7 @@ _Start PX4 with no simulator (i.e. to use your own "custom" simulator):_
 
 ## Настройка HITL для конкретного симулятора (Gazebo)
 ### _Примечание_
-Убедитесь, что QGroundControl не запущен!
+> Убедитесь, что QGroundControl не запущен!
 
 1. Соберите PX4 с помощью Gazebo (для создания подключаемых модулей Gazebo).
 
