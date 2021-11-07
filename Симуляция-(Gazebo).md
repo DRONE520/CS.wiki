@@ -56,3 +56,29 @@
 >ROS поддерживается только в Linux (не в macOS или Windows).
 
 Самый простой способ настроить симуляцию PX4 с ROS в Ubuntu Linux - использовать стандартный сценарий установки, который можно найти [в среде разработки в Linux> Gazebo с ROS ](https://docs.px4.io/master/en/dev_setup/dev_env_linux_ubuntu.html#rosgazebo). Скрипт устанавливает все необходимое: PX4, ROS "Melodic", симулятор Gazebo 9 и [MAVROS](https://docs.px4.io/master/en/ros/mavros_installation.html).
+
+### _Примечание_
+>Скрипт следует стандартной инструкции по установке ROS "Melodic". (открывается в новом окне), в которую входит Gazebo 9.
+
+## Запуск ROS / Simulation
+
+Приведенную ниже команду можно использовать для запуска симуляции и подключения к ней ROS через MAVROS , где `fcu_url` это IP / порт компьютера, на котором выполняется симуляция:
+
+`roslaunch mavros px4.launch fcu_url:="udp://:14540@192.168.1.36:14557"`
+
+Чтобы подключиться к localhost, используйте этот URL:
+
+`roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"`
+
+## What's Happening Behind the Scenes
+
+В этом разделе показано, как на самом деле работают ранее предоставленные инструкции по запуску (вы можете следовать им, чтобы вручную запустить моделирование и ROS).
+
+Сначала запустите симулятор, используя следующую команду:
+
+`no_sim=1 make px4_sitl_default gazebo`
+
+Консоль будет выглядеть так:
+![](https://sun9-21.userapi.com/impg/OPBOfw693KsxUUCw8ipe5kZWUJSuU6YpEdLTNQ/VN-YydKiUlc.jpg?size=1081x689&quality=96&sign=13e253680e81c7e4f1b5cf003d44ac4a&type=album)
+
+## Способы расширения функциональности СПО симуляции БПЛА (добавление внешних факторов в симуляцию мира)
