@@ -83,6 +83,7 @@ _Start PX4 with no simulator (i.e. to use your own "custom" simulator):_
 `make px4_sitl none_iris`
 
 ## Настройка HITL для конкретного симулятора (Gazebo)
+Hardware-in-the-Loop (HITL или HIL) - это режим моделирования, в котором обычная прошивка PX4 запускается на реальном оборудовании полетного контроллера. PX4 поддерживает HITL для мультикоптеров (с использованием jMAVSim или Gazebo) и VTOL (с использованием Gazebo).
 ### _Примечание_
 > Убедитесь, что QGroundControl не запущен!
 
