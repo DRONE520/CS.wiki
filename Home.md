@@ -89,6 +89,7 @@ _Start PX4 with no simulator (i.e. to use your own "custom" simulator):_
 1. Соберите PX4 с помощью Gazebo (для создания подключаемых модулей Gazebo).
 
 `cd <Firmware_clone>`
+
 `DONT_RUN=1 make px4_sitl_default gazebo`
 
 
