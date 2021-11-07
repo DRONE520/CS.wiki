@@ -82,4 +82,10 @@ _Start JMavSim with iris (default vehicle model):_
 _Start PX4 with no simulator (i.e. to use your own "custom" simulator):_
 `make px4_sitl none_iris`
 
-## Настройка HITL
+## Настройка HITL для конкретного симулятора (Gazebo)
+1. Соберите PX4 с помощью Gazebo (для создания подключаемых модулей Gazebo).
+`cd <Firmware_clone>
+DONT_RUN=1 make px4_sitl_default gazebo`
+
+
+
