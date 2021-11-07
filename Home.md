@@ -92,5 +92,22 @@ _Start PX4 with no simulator (i.e. to use your own "custom" simulator):_
 
 `DONT_RUN=1 make px4_sitl_default gazebo`
 
+2. Откройте файл sdf модели автомобиля (например, Tools / sitl_gazebo / models / iris_hitl / iris_hitl.sdf ).
+
+3. При необходимости замените serialDeviceпараметр ( /dev/ttyACM0).
+
+### _Примечание_
+> Последовательное устройство зависит от того, какой порт используется для подключения квадрокоптера к компьютеру (обычно это бывает `/dev/ttyACM0`). Простой способ проверить Ubuntu - подключить автопилот, открыть терминал и ввести `dmesg | grep "tty"`. Правильное устройство будет показано последним.
+
+4. Настройте переменные среды:
+
+`source Tools/setup_gazebo.bash $(pwd) $(pwd)/build/px4_sitl_default`
+
+и запускаем Gazebo в режиме HITL:
+
+`gazebo Tools/sitl_gazebo/worlds/hitl_iris.world`
+
+5. Запустите QGroundControl. Он должен автоматически подключаться к PX4 и Gazebo.
+
 
 
