@@ -47,3 +47,12 @@
 
 С более подробной информацией о функциональных возможностях, предлагаемых Gazebo, можно ознакомиться [здесь](https://docs.px4.io/master/en/simulation/gazebo.html#usage-configuration-options).
 
+
+## ROS
+[ROS](https://www.ros.org/) (операционная система роботов) может использоваться с PX4 и симулятором Gazebo. Он использует узел [MAVROS](https://docs.px4.io/master/en/ros/mavros_installation.html) MAVLink для связи с PX4.
+
+## Установка ROS и Gazebo
+### _Примечание_
+>ROS поддерживается только в Linux (не в macOS или Windows).
+
+Самый простой способ настроить симуляцию PX4 с ROS в Ubuntu Linux - использовать стандартный сценарий установки, который можно найти [в среде разработки в Linux> Gazebo с ROS ](https://docs.px4.io/master/en/dev_setup/dev_env_linux_ubuntu.html#rosgazebo). Скрипт устанавливает все необходимое: PX4, ROS "Melodic", симулятор Gazebo 9 и [MAVROS](https://docs.px4.io/master/en/ros/mavros_installation.html).
